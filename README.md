@@ -18,17 +18,14 @@ Ayudo a empresas y pymes a ahorrar tiempo automatizando tareas repetitivas con i
 
 **Análisis de datos**
 
-- Limpieza, exploración y análisis de datos con Python
-- Diseño de bases de datos relacionales y consultas SQL
-- Pipelines ETL, Data Warehouse y dashboards en Power BI
+- Limpieza y análisis de datos con Python
+- Dashboards para seguir los números del negocio
 
 ## Proyectos
 
 - 🤖 Automatización de procesos con IA
 - 📊 Análisis de datos con Python
-- 🔄 Pipeline ETL + Data Warehouse + dashboard en Power BI
-- 🗄️ Diseño de bases de datos relacionales con SQL
-- 🚀 API REST con FastAPI
+- 📈 Dashboards
 - 🖼️ Procesamiento de imágenes con OpenCV
 
 ## Stack
